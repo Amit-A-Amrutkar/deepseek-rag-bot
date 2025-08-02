@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+pymongo
+redis
+PyMuPDF # PyMuPDF
+python-docx
+docx2txt
